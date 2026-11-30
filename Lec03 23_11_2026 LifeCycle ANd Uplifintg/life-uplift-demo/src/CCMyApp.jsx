@@ -9,8 +9,18 @@ export default class CCMyApp extends Component {
         this.state = {
             num: 0
         };
+
+        //go fetch users from DB...5 secsasync () setState() ERR!
     }
 
+    componentDidMount(){
+        console.log('componentDidMount');  
+        //asynbc setSTAET()      
+    }
+
+    componentWillUnmount(){
+        console.log('componentWillUnmount');        
+    }
 
     getNum = (numData) => {
         this.setState({num : numData});
