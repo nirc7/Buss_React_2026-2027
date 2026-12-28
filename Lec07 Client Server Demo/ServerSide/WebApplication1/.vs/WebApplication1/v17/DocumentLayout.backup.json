@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ruppin\\Desktop\\Buss_React_2026-2027\\Lec07 Client Server Demo\\ServerSide\\WebApplication1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9BAA5CB6-2BC8-47FB-92EC-D0BFCFD8D000}|WebApplication1\\WebApplication1.csproj|c:\\users\\ruppin\\desktop\\buss_react_2026-2027\\lec07 client server demo\\serverside\\webapplication1\\webapplication1\\controllers\\studentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9BAA5CB6-2BC8-47FB-92EC-D0BFCFD8D000}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\controllers\\studentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9BAA5CB6-2BC8-47FB-92EC-D0BFCFD8D000}|WebApplication1\\WebApplication1.csproj|c:\\users\\ruppin\\desktop\\buss_react_2026-2027\\lec07 client server demo\\serverside\\webapplication1\\webapplication1\\models\\dbstudentsmock.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9BAA5CB6-2BC8-47FB-92EC-D0BFCFD8D000}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\models\\dbstudentsmock.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9BAA5CB6-2BC8-47FB-92EC-D0BFCFD8D000}|WebApplication1\\WebApplication1.csproj|c:\\users\\ruppin\\desktop\\buss_react_2026-2027\\lec07 client server demo\\serverside\\webapplication1\\webapplication1\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9BAA5CB6-2BC8-47FB-92EC-D0BFCFD8D000}|WebApplication1\\WebApplication1.csproj|solutionrelative:webapplication1\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "StudentsController.cs",
+              "DocumentMoniker": "C:\\Users\\ruppin\\Desktop\\Buss_React_2026-2027\\Lec07 Client Server Demo\\ServerSide\\WebApplication1\\WebApplication1\\Controllers\\StudentsController.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Controllers\\StudentsController.cs",
+              "ToolTip": "C:\\Users\\ruppin\\Desktop\\Buss_React_2026-2027\\Lec07 Client Server Demo\\ServerSide\\WebApplication1\\WebApplication1\\Controllers\\StudentsController.cs*",
+              "RelativeToolTip": "WebApplication1\\Controllers\\StudentsController.cs*",
+              "ViewState": "AgIAACkAAAAAAAAAAAAmwEAAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-28T10:42:12.678Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DBStudentsMock.cs",
+              "DocumentMoniker": "C:\\Users\\ruppin\\Desktop\\Buss_React_2026-2027\\Lec07 Client Server Demo\\ServerSide\\WebApplication1\\WebApplication1\\Models\\DBStudentsMock.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Models\\DBStudentsMock.cs",
+              "ToolTip": "C:\\Users\\ruppin\\Desktop\\Buss_React_2026-2027\\Lec07 Client Server Demo\\ServerSide\\WebApplication1\\WebApplication1\\Models\\DBStudentsMock.cs",
+              "RelativeToolTip": "WebApplication1\\Models\\DBStudentsMock.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-28T10:40:11.316Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\Users\\ruppin\\Desktop\\Buss_React_2026-2027\\Lec07 Client Server Demo\\ServerSide\\WebApplication1\\WebApplication1\\Models\\Student.cs",
+              "RelativeDocumentMoniker": "WebApplication1\\Models\\Student.cs",
+              "ToolTip": "C:\\Users\\ruppin\\Desktop\\Buss_React_2026-2027\\Lec07 Client Server Demo\\ServerSide\\WebApplication1\\WebApplication1\\Models\\Student.cs",
+              "RelativeToolTip": "WebApplication1\\Models\\Student.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-28T10:38:54.466Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
